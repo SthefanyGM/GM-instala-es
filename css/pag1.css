@@ -1,0 +1,67 @@
+:root {
+    --fundo: #030305;
+    --tinta: #e8e4d8;
+    --importante: #29ace0;
+    --cinza-legenda: #595752;
+
+    --fonte: Georgia, 'Times New Roman', serif;
+    --fonte-explicacao: Ariel, Helvetica, sans-serif;
+
+    --raio: 8px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: var(--fundo);
+    font-family: var(--fonte);
+    font-style: italic;
+    color: var(--tinta);
+}
+
+.cabecalho {
+    display: flex;
+    justify-content: space-between;
+    padding: 12px;
+    /* border-style: double; */
+    border-bottom: 4px double var(--importante);
+}
+
+
+.cabecalho a {
+    padding: 8px;
+    text-decoration: none;
+    color: var(--tinta);
+}
+
+.cabecalho a:hover {
+    background-color: var(--importante);
+    padding: 8px;
+    border-radius: var(--raio);
+}
+
+.bemVindo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* height: 100vh; */
+    
+}
+
+.bemVindo img{
+    width: 50%;
+    height: auto;
+    border-radius: var(--raio);
+    display: block;
+    /* margin-bottom: 10px; */
+}
+
+.comecar {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}

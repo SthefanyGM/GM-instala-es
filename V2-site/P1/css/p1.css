@@ -1,0 +1,491 @@
+:root {
+    --fundo: #030305;
+    --tinta: #ffffff;
+    --importante: #29ace0;
+    --cinza-legenda: #595752;
+
+    --fonte: Georgia, 'Times New Roman', serif;
+    --fonte-explicacao: Arial, Helvetica, sans-serif;
+
+    --raio: 8px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--fundo);
+    font-family: var(--fonte);
+    color: var(--tinta);
+}
+
+#inicio, #servicos, #contato {
+    scroll-margin-top: 90px;
+}
+
+/* header */
+
+.cabecalho {
+    background-color: var(--fundo);
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 70px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 30px;
+    z-index: 1000;
+    overflow-x: hidden;
+    border-bottom: 4px double var(--importante);
+}
+
+
+.navegacao a {
+    text-decoration: none;
+    color: var(--tinta);
+    padding: 10px;
+}
+
+.navegacao a:hover {
+    color: var(--importante);
+}
+
+.navegacao button {
+    border-radius: var(--raio);
+    padding: 8px;
+}
+
+.navegacao button:hover {
+    cursor: pointer;
+    transform: scale(1.08);
+    transition: .3s;
+}
+
+.cabecalho img {
+    height: 60px;
+    width: auto;
+    max-height: 90px;
+}
+
+/* começo do site */
+
+.corpo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.bemVindo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-bottom: 4px double var(--importante);
+    padding: 80px;
+}
+
+.bemVindo img {
+    display: block;
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    margin: 0 auto;
+}
+
+.bemVindo .slogan {
+    font-style: italic;
+    font-size: 12px;
+}
+
+/* inicio */
+
+.grade {
+    margin: 20px;
+    padding: 40px;
+}
+
+#inicio {
+    border-bottom: 4px double var(--importante);
+    padding-bottom: 20px;
+}
+
+#inicio h1{
+    font-size: 20px;
+    padding: 20px;
+    padding-top: 0;
+    justify-content: center;
+    align-items: center;
+}
+
+#inicio p {
+    padding-bottom: 10px;
+}
+
+/* serviços */
+
+#servicos {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+    border-bottom: 4px double var(--importante);
+    padding-bottom: 40px;
+}
+
+#servicos h2 {
+    padding: 20px;
+    align-items: center;
+    justify-content: center;
+}
+
+.card-servico {
+    align-items: center;
+    padding: 20px;
+    border-radius: var(--raio);
+    margin: 20px;
+    color: var(--fundo);
+    background: var(--tinta);
+    border: 4px groove var(--importante);
+}
+
+.card-servico li {
+    font-family: var(--fonte-explicacao);
+    font-size: 15px;
+    margin-left: 20px;
+}
+
+.card-servico h3 {
+    padding-bottom: 10px;
+}
+
+.mais a {
+    color: var(--importante);
+}
+
+/* galeria */
+
+.galeria {
+    display: grid;
+    grid-template-columns: 
+    repeat(auto-fit, minmax(300px,1fr));
+    gap: 30px;
+    align-items: start;
+    border-bottom: 4px double var(--importante);
+    padding-bottom: 40px;
+}
+
+.galeria h2 {
+    padding: 20px;
+    grid-column: 1/-1;
+    text-align: center;
+    margin: 0;
+    margin-top: 20px;
+    align-items: center;
+    justify-content: center;
+}
+
+.galeria img {
+    display: block;
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    margin: 0 auto;
+    border-radius: var(--raio);
+    border: 1px solid var(--cinza-legenda);
+    margin-bottom: 8px;
+}
+
+.carrossel {
+    position: relative;
+}
+
+.carrossel img{
+    display: none;
+    width: 100%;
+    border-radius: var(--raio);
+}
+
+.carrossel img.ativa {
+    display: block;
+}
+
+.carrossel button {
+    position: absolute;
+    top: 45%;
+    transform: translateY(-50%);
+    width: 35px;
+    border: none;
+    background: var(--tinta);
+    height: 35px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.carrossel button:hover {
+    transform: scale(1);
+    transition: .3s;
+}
+
+.anterior {
+    left: 10px;
+}
+
+.proximo {
+    right: 10px;
+}   
+
+/* contato */
+
+#contato {
+    padding: 40px 20px;
+}
+
+#contato h2 {
+    text-align: center;
+    margin-bottom: 10px;
+    font-size: 28px;
+}
+
+#contato p {
+    text-align: center;
+    color: var(--tinta);
+    margin-bottom: 30px;
+    font-family: var(--fonte-explicacao);
+}
+
+#form-contato {
+    max-width: 650px;
+    margin: 0 auto;
+    padding: 30px;
+    background: var(--tinta);
+    border: 4px groove var(--importante);
+    border-radius: var(--raio);
+    color: var(--fundo);
+
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.campo label {
+    font-weight: bold;
+    font-size: 15px;
+}
+
+.campo input {
+    padding: 12px;
+    border: 2px solid var(--cinza-legenda);
+    border-radius: var(--raio);
+    font-size: 15px;
+    font-family: var(--fonte-explicacao);
+    transition: .3s;
+}
+
+.campo input:focus {
+    outline: none;
+    border-color: var(--importante);
+    box-shadow: 0 0 8px rgba(41, 172, 224, .4);
+}
+
+.campo input[readonly] {
+    background: #f1f1f1;
+    color: #666;
+}
+
+#form-contato button {
+    padding: 14px;
+    background: var(--importante);
+    color: var(--tinta);
+    border: none;
+    border-radius: var(--raio);
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: .3s;
+}
+
+#form-contato button:hover {
+    transform: translateY(-2px);
+    background: #1f94c2;
+}
+
+#form-contato button:active {
+    transform: scale(.98);
+}
+
+/* footer */
+
+footer{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:25px 50px;
+    margin-top:50px;
+    border-top:4px double var(--importante);
+    background:var(--fundo);
+}
+
+.footer-info{
+    display:flex;
+    flex-direction:column;
+    gap:5px;
+}
+
+.footer-info p{
+    font-size:15px;
+}
+
+.redes-sociais img{
+    width:45px;
+    transition:.3s;
+}
+
+.redes-sociais img:hover {
+    transform:scale(1.15);
+}
+
+/* celular */
+
+@media (max-width: 768px) {
+    #form-contato {
+        width: 100%;
+        padding: 20px;
+    }
+
+    .campo input {
+        width: 100%;
+    }
+
+    #form-contato button {
+        width: 100%;
+    }
+
+    #contato h2 {
+        font-size: 24px;
+    }
+
+    .navegacao {
+        flex-direction: column;
+    }
+
+    .cabecalho {
+        position: static;
+        flex-direction: column;
+        justify-content: center;
+        height: auto;
+        padding: 15px;
+        gap: 15px;
+    }
+
+    .navegacao {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .bemVindo {
+        padding: 40px 20px;
+        margin: 10px;
+    }
+    
+    .bemVindo img {
+        max-width: 260px;
+    }
+
+    .slogan {
+        text-align: center;
+        font-size: 14px;
+    }
+
+    .grade {
+        margin: 10px;
+        padding: 15px;
+    }
+
+    #inicio h1, #servicos h2, .galeria h2 {
+        font-size: 28px;
+        text-align: center;
+        margin-left: 0;
+    }
+
+    .card-servico {
+        width: 100%;
+        margin: 10px 0;
+    }
+
+    .galeria {
+        grid-template-columns: 1fr;
+    }
+
+    .carrossel button {
+        width: 30px;
+        height: 30px;
+    }
+
+    body {
+        font-size: 16px;}
+        .card-servico li {
+            font-size: 14px;
+        }
+    }
+
+    footer{
+        flex-direction:column;
+        gap:20px;
+        text-align:center;
+    }
+
+/* tablet */
+
+@media (max-width: 992px) {
+    .cabecalho {
+        padding: 0 20px;
+    }
+
+    .cabecalho img {
+        height: 50px;
+    }
+
+    .bemVindo {
+        padding: 90px 40px 50px;
+    }
+
+    .bemVindo img {
+        max-width: 400px;
+    }
+
+    .grade {
+        padding: 20px;
+    }
+
+    .galeria {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    #form-contato {
+        width: 90%;
+        padding: 25px;
+    }
+
+    .campo input,
+    .campo textarea {
+        width: 100%;
+    }
+
+}
+
